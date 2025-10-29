@@ -1,0 +1,22 @@
+
+{% extends "layout.html" %}
+{% block contenido %}
+
+<h1>A por B</h1>
+<form action="/resultado" method="post">
+    <div class="mb-3">
+        <label for="A" class="form-label">A:</label>
+        <input type="text" for="A" class="form-control" id="a" name="a" placeholder="A">
+    </div>
+    <div class="mb-3">
+        <label for="B" class="form-label">B:</label>
+        <input type="text" for="B" class="form-control" id="b" name="b" placeholder="B">
+    </div>
+    <div>
+        <button type="submit" class="btn btn-primary">
+            Calcular
+        </button>
+    </div>
+</form>
+
+{% endblock %}
